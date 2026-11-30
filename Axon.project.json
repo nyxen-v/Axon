@@ -1,0 +1,14 @@
+{
+  "name": "Axon",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Axon": {
+        "$path": "src"
+      },
+      "Tests": {
+        "$path": "tests"
+      }
+    }
+  }
+}
