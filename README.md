@@ -65,7 +65,7 @@ Add Axon to the server dependencies in `wally.toml`:
 
 ```toml
 [server-dependencies]
-Axon = "akari-yn/axon@1.0.0"
+Axon = "akari-yn/axon@0.4.0"
 ```
 
 Run `wally install` and sync the generated server packages into your experience (for example, using Rojo). The examples below assume Axon is available at `ServerStorage.Packages.Axon`; adjust the require path to match your project mapping.
